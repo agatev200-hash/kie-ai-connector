@@ -2,6 +2,7 @@
   "name": "kie-ai-mcp-connector",
   "version": "1.0.0",
   "description": "Remote MCP server that connects Claude to the Kie.ai image generation API (banners, ads, GPT-Image, Flux Kontext, and any other Kie.ai model).",
+  "license": "MIT",
   "type": "module",
   "main": "dist/server.js",
   "scripts": {
